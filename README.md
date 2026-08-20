@@ -1,4 +1,4 @@
-﻿# algorithm-math-ai-roadmap
+# algorithm-math-ai-roadmap
 
 Long-term learning roadmap combining algorithms, discrete math, and AI/machine learning topics. Organized by weekly milestones and projects.
 
@@ -14,4 +14,3 @@ Structure
 - 08_llm_ai_engineering: LLMs, prompt engineering, system design
 - projects: Project-based learning
 - progress: Weekly progress notes and solutions
-
